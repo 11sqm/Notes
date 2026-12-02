@@ -226,7 +226,7 @@ $$|f(x)-g(x)|=|g(x + \Delta x) - g(x)| \leq L |\Delta x|$$
 
 由于共 N 个条带，因此条带宽度为 $\frac{1}{N}$。
 
-![一维逼近误差](一维逼近误差.png)
+![一维逼近误差](./pictures/一维逼近误差.png)
 
 上方三角面积为 $\frac{1}{2}\frac{L}{N^2}$，因此对于总误差有：
 $$\int|f(x)-g(x)|dx\leq N\cdot \frac{1}{2}\frac{L}{N^2}=\frac{L}{2N}$$
@@ -236,7 +236,7 @@ $$\int|f(x)-g(x)|dx\leq N\cdot \frac{1}{2}\frac{L}{N^2}=\frac{L}{2N}$$
 #### (2) Higher input dimension
 假设有 N 个超矩形，则每条边欧几里得长度为 $\frac{1}{N^{\frac{1}{d}}}$。
 
-![高维逼近误差](高维逼近误差.png)
+![高维逼近误差](./pictures/高维逼近误差.png)
 
 因此对于总误差，有：
 $$\int|f(x)-g(x)|dx\leq N\cdot \frac{L}{N^{\frac{1}{d}}}\cdot\frac{1}{N}=\frac{L}{N^{\frac{1}{d}}}$$
@@ -313,4 +313,4 @@ $$\operatorname{KINKS}_L\leq2n\operatorname{KINKS}_{L-1}$$
 由于 n 表示宽度，L 表示深度，因此上界最多随宽度呈现多项式增长，而随深度呈指数级增长。由此构造出一特定函数，能够由深层函数高效表示。
 
 然而，scaling law 表明，在一定的模型规模和合理的网络架构范围内，神经网络的性能主要取决于模型参数量、训练数据量和计算量，而对网络深度与宽度的具体分配相对不敏感。
-![scaling law](<scaling law.png>)
+![scaling law](<pictures/scaling law.png>)
